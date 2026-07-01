@@ -1,0 +1,14 @@
+{
+  "name": "procrm-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Real REST API backend for ProCRM — auth, leads, pipeline, tasks. Pure Node.js (no external dependencies required) using built-in node:http, node:sqlite, node:crypto.",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  }
+}
